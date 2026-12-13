@@ -6,84 +6,150 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Husain Home Interior</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f7f5f1;color:#252525}
-header{background:#182c3d;color:white;text-align:center;padding:30px 15px}
-header h1{font-size:30px;margin:5px}
-header p{color:#e9c78b}
-nav{background:#b68a4c;padding:13px;text-align:center}
-nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold}
-.hero{padding:55px 18px;text-align:center;background:linear-gradient(135deg,#20384b,#111d29);color:white}
-.hero h2{font-size:30px}
-.hero p{line-height:1.8}
-.btn{display:inline-block;background:#c89b58;color:white;padding:13px 22px;border-radius:6px;text-decoration:none;margin:8px;font-weight:bold}
-section{padding:35px 18px;text-align:center}
-h2{color:#20384b}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px;max-width:900px;margin:auto}
-.service{background:white;padding:25px 10px;border-radius:10px;box-shadow:0 3px 12px #0001;font-weight:bold}
-.service span{display:block;font-size:32px;margin-bottom:12px}
-.contact{background:#20384b;color:white}
-.contact h2{color:#e9c78b}
-footer{background:#111d29;color:white;text-align:center;padding:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#101010;color:white}
+header{text-align:center;padding:20px;background:#080808;border-bottom:2px solid #d4af37}
+.logo{font-size:25px;font-weight:bold;color:#f2d16b}
+.hero{min-height:430px;padding:45px 15px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(135deg,#080808,#253329,#080808);border-bottom:4px solid #d4af37}
+.hero h1{font-size:34px;color:#f2d16b;line-height:1.3;margin-bottom:16px}
+.hero h2{font-size:21px;margin-bottom:20px}
+.hero p{font-size:16px;line-height:2;color:#f5d775}
+.buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:13px 22px;background:#e5c45b;color:#111;text-decoration:none;border-radius:7px;font-weight:bold}
+.whatsapp{background:#20c66b;color:white}
+.services,.about,.contact{text-align:center;padding:35px 15px}
+h2.section-title{font-size:27px;color:#f2d16b;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:13px;max-width:900px;margin:auto}
+.item{padding:22px 8px;background:#20251f;border:1px solid #c5a445;border-radius:10px;color:#f5d775;font-weight:bold}
+.about p,.contact p{line-height:1.9;margin:8px auto;max-width:700px}
+footer{text-align:center;padding:20px;background:#080808;color:#d9bd61}
 </style>
 </head>
 <body>
-
 <header>
-<h1>HUSAIN HOME INTERIOR</h1>
-<p>Beautiful Homes | Quality Work | Reasonable Rates</p>
+<div class="logo">HUSAIN HOME INTERIOR</div>
 </header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
-</nav>
-
-<div class="hero" id="home">
-<h2>Welcome to Husain Home Interior</h2>
-<p>हम आपके घर को देते हैं एक खूबसूरत और शानदार नया रूप।<br>
-Good Quality Work at Reasonable Rates.</p>
-<a class="btn" href="tel:7351315453">Call Now</a>
-<a class="btn" href="https://wa.me/917351315453">WhatsApp Us</a>
-</div>
-
-<section id="services">
-<h2>OUR SERVICES</h2>
-<p>Interior Design & Home Decoration</p>
-<div class="services">
-<div class="service"><span>🍽️</span>Modular Kitchen</div>
-<div class="service"><span>🚪</span>Wardrobe</div>
-<div class="service"><span>📺</span>TV Panel</div>
-<div class="service"><span>💡</span>False Ceiling</div>
-<div class="service"><span>🏠</span>PVC Ceiling</div>
-<div class="service"><span>✨</span>Fluted Panel</div>
-<div class="service"><span>🛋️</span>Interior Design</div>
-<div class="service"><span>🪵</span>Woodwork</div>
+<section class="hero">
+<h1>WELCOME TO<br>HUSAIN HOME INTERIOR</h1>
+<h2>Make Your Dream Home Beautiful</h2>
+<p>
+MODULAR KITCHEN • WARDROBE • TV PANEL<br>
+FALSE CEILING • PVC CEILING • FLUTED PANEL<br>
+COMPLETE INTERIOR DESIGN
+</p>
+<p>Premium Quality Work | Reasonable Rates</p>
+<div class="buttons">
+<a class="btn" href="tel:7351351453">CALL NOW</a>
+<a class="btn whatsapp" href="https://wa.me/917351351453">WHATSAPP</a>
 </div>
 </section>
 
-<section>
-<h2>WHY CHOOSE US?</h2>
-<p>✔ Good Quality Work</p>
-<p>✔ Reasonable Rates</p>
-<p>✔ Professional Interior Work</p>
-<p>✔ Customer Satisfaction</p>
+<section class="services">
+<h2 class="section-title">OUR SERVICES</h2>
+<div class="grid">
+<div class="item">MODULAR KITCHEN</div>
+<div class="item">WARDROBE</div>
+<div class="item">TV PANEL</div>
+<div class="item">FALSE CEILING</div>
+<div class="item">PVC CEILING</div>
+<div class="item">FLUTED PANEL</div>
+<div class="item">INTERIOR DESIGN</div>
+</div>
 </section>
 
-<section class="contact" id="contact">
-<h2>CONTACT US</h2>
-<h3>HUSAIN HOME INTERIOR</h3>
-<p>Call for Site Visit & Booking</p>
-<h2 style="color:white">7351315453</h2>
-<a class="btn" href="tel:7351315453">Call Now</a>
-<a class="btn" href="https://wa.me/917351315453">WhatsApp Now</a>
+<section class="about">
+<h2 class="section-title">ABOUT US</h2>
+<p>Beautiful home interior solutions with quality materials, professional finishing and reasonable rates.</p>
+</section>
+
+<section class="contact">
+<h2 class="section-title">CONTACT US</h2>
+<p>Call / WhatsApp: <strong>7351351453</strong></p>
 <p>Noida | Greater Noida | Ghaziabad | Delhi NCR | Moradabad | Kashipur</p>
+<div class="buttons">
+<a class="btn" href="tel:7351351453">CALL NOW</a>
+<a class="btn whatsapp" href="https://wa.me/917351351453">CHAT ON WHATSAPP</a>
+</div>
 </section>
 
-<footer>
-© 2026 Husain Home Interior. All Rights Reserved.
-</footer>
+<footer>© 2026 Husain Home Interior | All Rights Reserved</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Husain Home Interior</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#101010;color:white}
+header{text-align:center;padding:20px;background:#080808;border-bottom:2px solid #d4af37}
+.logo{font-size:25px;font-weight:bold;color:#f2d16b}
+.hero{min-height:430px;padding:45px 15px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(135deg,#080808,#253329,#080808);border-bottom:4px solid #d4af37}
+.hero h1{font-size:34px;color:#f2d16b;line-height:1.3;margin-bottom:16px}
+.hero h2{font-size:21px;margin-bottom:20px}
+.hero p{font-size:16px;line-height:2;color:#f5d775}
+.buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:13px 22px;background:#e5c45b;color:#111;text-decoration:none;border-radius:7px;font-weight:bold}
+.whatsapp{background:#20c66b;color:white}
+.services,.about,.contact{text-align:center;padding:35px 15px}
+h2.section-title{font-size:27px;color:#f2d16b;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:13px;max-width:900px;margin:auto}
+.item{padding:22px 8px;background:#20251f;border:1px solid #c5a445;border-radius:10px;color:#f5d775;font-weight:bold}
+.about p,.contact p{line-height:1.9;margin:8px auto;max-width:700px}
+footer{text-align:center;padding:20px;background:#080808;color:#d9bd61}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">HUSAIN HOME INTERIOR</div>
+</header>
 
+<section class="hero">
+<h1>WELCOME TO<br>HUSAIN HOME INTERIOR</h1>
+<h2>Make Your Dream Home Beautiful</h2>
+<p>
+MODULAR KITCHEN • WARDROBE • TV PANEL<br>
+FALSE CEILING • PVC CEILING • FLUTED PANEL<br>
+COMPLETE INTERIOR DESIGN
+</p>
+<p>Premium Quality Work | Reasonable Rates</p>
+<div class="buttons">
+<a class="btn" href="tel:7351351453">CALL NOW</a>
+<a class="btn whatsapp" href="https://wa.me/917351351453">WHATSAPP</a>
+</div>
+</section>
+
+<section class="services">
+<h2 class="section-title">OUR SERVICES</h2>
+<div class="grid">
+<div class="item">MODULAR KITCHEN</div>
+<div class="item">WARDROBE</div>
+<div class="item">TV PANEL</div>
+<div class="item">FALSE CEILING</div>
+<div class="item">PVC CEILING</div>
+<div class="item">FLUTED PANEL</div>
+<div class="item">INTERIOR DESIGN</div>
+</div>
+</section>
+
+<section class="about">
+<h2 class="section-title">ABOUT US</h2>
+<p>Beautiful home interior solutions with quality materials, professional finishing and reasonable rates.</p>
+</section>
+
+<section class="contact">
+<h2 class="section-title">CONTACT US</h2>
+<p>Call / WhatsApp: <strong>7351351453</strong></p>
+<p>Noida | Greater Noida | Ghaziabad | Delhi NCR | Moradabad | Kashipur</p>
+<div class="buttons">
+<a class="btn" href="tel:7351351453">CALL NOW</a>
+<a class="btn whatsapp" href="https://wa.me/917351351453">CHAT ON WHATSAPP</a>
+</div>
+</section>
+
+<footer>© 2026 Husain Home Interior | All Rights Reserved</footer>
 </body>
 </html>
